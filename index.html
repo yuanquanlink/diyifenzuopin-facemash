@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>第一份作品</title>
     <link rel="icon" href="./favicon.svg" />
-    <script type="module" crossorigin src="./assets/index-BD7LM25l.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D6-EbUyd.css">
+    <script type="module" crossorigin src="./assets/index-BmF_pqgN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D_Vq-ZhN.css">
   </head>
   <body>
     <canvas id="view"></canvas>
@@ -16,12 +16,16 @@
         <div class="screen">
           <div id="code"></div>
           <iframe id="page" title="页面"></iframe>
+          <div id="down" hidden>站点已经关掉。</div>
         </div>
         <div id="strip"></div>
         <div class="keys">
           <button type="button" id="key-log">日志</button>
           <button type="button" id="key-code">代码</button>
           <button type="button" id="key-page">页面</button>
+          <button type="button" id="key-up" class="faint" hidden>摆上去</button>
+          <button type="button" id="key-shut" class="faint" hidden>关掉</button>
+          <span id="count" hidden></span>
         </div>
       </div>
     </div>
