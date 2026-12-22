@@ -1,4 +1,16 @@
-# 第一份作品 · Facemash 篇
+<div align="center">
+
+# 第一份作品 · Facemash 宿舍原型篇
+
+[![Play Live](https://img.shields.io/badge/▶%20Play%20Live-GitHub%20Pages-e11d48?style=for-the-badge)](https://yuanquanlink.github.io/diyifenzuopin-facemash/)
+[![Stars](https://img.shields.io/github/stars/yuanquanlink/diyifenzuopin-facemash?style=for-the-badge&color=f59e0b)](https://github.com/yuanquanlink/diyifenzuopin-facemash/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
+
+> 在房间里操作笔记本电脑，切换「日志 / 代码 / 页面」视图，亲历一段“把原型摆上线、再关掉站点”的夜晚。
+
+</div>
+
+---
 
 一个浏览器内可交互的叙事体验：在房间里走动并操作笔记本电脑，切换「日志 / 代码 / 页面」视图，亲历一段“把原型摆上线、再关掉站点”的夜晚。
 
